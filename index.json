@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T22:02:55.583Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T09:20:24.563Z",
   "regions": [
     {
       "regionId": "world",
@@ -30,7 +30,7 @@
       "regionId": "asia",
       "name": "Asie",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "oceania",
@@ -41,7 +41,7 @@
     {
       "regionId": "ci",
       "name": "Côte d'Ivoire",
-      "blocks": 3,
+      "blocks": 2,
       "method": "extractive"
     },
     {
@@ -69,12 +69,6 @@
       "method": "extractive"
     },
     {
-      "regionId": "ci-bouake",
-      "name": "Bouaké",
-      "blocks": 1,
-      "method": "llm"
-    },
-    {
       "regionId": "fr",
       "name": "France",
       "blocks": 8,
@@ -84,13 +78,13 @@
       "regionId": "gb",
       "name": "Royaume-Uni",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "de",
       "name": "Allemagne",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "es",
@@ -108,7 +102,7 @@
       "regionId": "fr-lyon",
       "name": "Lyon",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "fr-rennes",
@@ -126,7 +120,7 @@
       "regionId": "br",
       "name": "Brésil",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "ca",
@@ -138,7 +132,7 @@
       "regionId": "cn",
       "name": "Chine",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "jp",
@@ -150,13 +144,13 @@
       "regionId": "in",
       "name": "Inde",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "au",
       "name": "Australie",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     }
   ],
   "failures": 0,
