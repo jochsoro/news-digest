@@ -1,12 +1,12 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T04:29:55.905Z",
+  "generatedAt": "2026-12-12T19:03:26.027Z",
   "regions": [
     {
       "regionId": "world",
       "name": "Monde",
       "blocks": 12,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "africa",
@@ -18,13 +18,13 @@
       "regionId": "europe",
       "name": "Europe",
       "blocks": 8,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "americas",
       "name": "Amériques",
       "blocks": 2,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "asia",
@@ -72,19 +72,19 @@
       "regionId": "ci-yamoussoukro",
       "name": "Yamoussoukro",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "fr",
       "name": "France",
       "blocks": 8,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "gb",
       "name": "Royaume-Uni",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "de",
@@ -102,7 +102,7 @@
       "regionId": "fr-paris",
       "name": "Paris",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "fr-lyon",
@@ -114,7 +114,7 @@
       "regionId": "fr-rennes",
       "name": "Rennes",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "us",
@@ -160,5 +160,5 @@
     }
   ],
   "failures": 0,
-  "ai": "gemini-3.5-flash-lite"
+  "ai": "gemini-3.6-flash"
 }
