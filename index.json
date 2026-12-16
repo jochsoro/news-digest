@@ -1,17 +1,17 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:16:11.743Z",
+  "generatedAt": "2026-12-16T14:53:22.111Z",
   "regions": [
     {
       "regionId": "world",
       "name": "Monde",
-      "blocks": 12,
+      "blocks": 11,
       "method": "extractive"
     },
     {
       "regionId": "africa",
       "name": "Afrique",
-      "blocks": 4,
+      "blocks": 3,
       "method": "llm"
     },
     {
@@ -24,49 +24,13 @@
       "regionId": "americas",
       "name": "Amériques",
       "blocks": 2,
-      "method": "llm"
-    },
-    {
-      "regionId": "asia",
-      "name": "Asie",
-      "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "oceania",
       "name": "Océanie",
       "blocks": 1,
-      "method": "llm"
-    },
-    {
-      "regionId": "ci",
-      "name": "Côte d'Ivoire",
-      "blocks": 4,
-      "method": "llm"
-    },
-    {
-      "regionId": "sn",
-      "name": "Sénégal",
-      "blocks": 1,
-      "method": "llm"
-    },
-    {
-      "regionId": "ng",
-      "name": "Nigéria",
-      "blocks": 1,
-      "method": "llm"
-    },
-    {
-      "regionId": "ma",
-      "name": "Maroc",
-      "blocks": 1,
-      "method": "llm"
-    },
-    {
-      "regionId": "ci-abidjan",
-      "name": "Abidjan",
-      "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "fr",
@@ -105,44 +69,14 @@
       "method": "extractive"
     },
     {
-      "regionId": "fr-rennes",
-      "name": "Rennes",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
       "regionId": "us",
       "name": "États-Unis",
       "blocks": 2,
       "method": "extractive"
     },
     {
-      "regionId": "br",
-      "name": "Brésil",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
       "regionId": "ca",
       "name": "Canada",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
-      "regionId": "cn",
-      "name": "Chine",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
-      "regionId": "jp",
-      "name": "Japon",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
-      "regionId": "in",
-      "name": "Inde",
       "blocks": 1,
       "method": "extractive"
     },
@@ -153,6 +87,6 @@
       "method": "extractive"
     }
   ],
-  "failures": 1,
-  "ai": "coupé : aucun modèle Gemini utilisable (dernier : HTTP 429 You exceeded your current quota, please check your plan and billing det)"
+  "failures": 30,
+  "ai": "gemini-3.8-flash"
 }
