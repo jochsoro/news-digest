@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T20:24:59.511Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:44:54.738Z",
   "regions": [
     {
       "regionId": "world",
       "name": "Monde",
-      "blocks": 11,
+      "blocks": 12,
       "method": "extractive"
     },
     {
@@ -41,20 +41,56 @@
     {
       "regionId": "ci",
       "name": "Côte d'Ivoire",
+      "blocks": 4,
+      "method": "extractive"
+    },
+    {
+      "regionId": "sn",
+      "name": "Sénégal",
       "blocks": 1,
       "method": "extractive"
+    },
+    {
+      "regionId": "ng",
+      "name": "Nigéria",
+      "blocks": 1,
+      "method": "extractive"
+    },
+    {
+      "regionId": "ma",
+      "name": "Maroc",
+      "blocks": 1,
+      "method": "extractive"
+    },
+    {
+      "regionId": "ci-abidjan",
+      "name": "Abidjan",
+      "blocks": 1,
+      "method": "llm"
+    },
+    {
+      "regionId": "ci-yamoussoukro",
+      "name": "Yamoussoukro",
+      "blocks": 1,
+      "method": "llm"
+    },
+    {
+      "regionId": "ci-bouake",
+      "name": "Bouaké",
+      "blocks": 1,
+      "method": "llm"
     },
     {
       "regionId": "fr",
       "name": "France",
       "blocks": 8,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "gb",
       "name": "Royaume-Uni",
       "blocks": 1,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "de",
@@ -81,9 +117,21 @@
       "method": "llm"
     },
     {
+      "regionId": "fr-rennes",
+      "name": "Rennes",
+      "blocks": 1,
+      "method": "llm"
+    },
+    {
       "regionId": "us",
       "name": "États-Unis",
       "blocks": 2,
+      "method": "llm"
+    },
+    {
+      "regionId": "br",
+      "name": "Brésil",
+      "blocks": 1,
       "method": "llm"
     },
     {
@@ -93,12 +141,30 @@
       "method": "llm"
     },
     {
+      "regionId": "cn",
+      "name": "Chine",
+      "blocks": 1,
+      "method": "llm"
+    },
+    {
+      "regionId": "jp",
+      "name": "Japon",
+      "blocks": 1,
+      "method": "llm"
+    },
+    {
+      "regionId": "in",
+      "name": "Inde",
+      "blocks": 1,
+      "method": "extractive"
+    },
+    {
       "regionId": "au",
       "name": "Australie",
       "blocks": 1,
       "method": "llm"
     }
   ],
-  "failures": 29,
-  "ai": "gemini-3.6-flash"
+  "failures": 0,
+  "ai": "gemini-3.5-flash"
 }
