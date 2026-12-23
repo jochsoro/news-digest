@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T18:17:42.469Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T10:52:04.165Z",
   "regions": [
     {
       "regionId": "world",
       "name": "Monde",
       "blocks": 12,
-      "method": "extractive"
+      "method": "llm"
     },
     {
       "regionId": "africa",
@@ -69,12 +69,6 @@
       "method": "extractive"
     },
     {
-      "regionId": "ci-bouake",
-      "name": "Bouaké",
-      "blocks": 1,
-      "method": "extractive"
-    },
-    {
       "regionId": "fr",
       "name": "France",
       "blocks": 8,
@@ -96,7 +90,7 @@
       "regionId": "es",
       "name": "Espagne",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "fr-paris",
@@ -126,13 +120,13 @@
       "regionId": "br",
       "name": "Brésil",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "ca",
       "name": "Canada",
       "blocks": 1,
-      "method": "llm"
+      "method": "extractive"
     },
     {
       "regionId": "cn",
@@ -160,5 +154,5 @@
     }
   ],
   "failures": 0,
-  "ai": "coupé : aucun modèle Gemini utilisable (dernier : HTTP 429 You exceeded your current quota, please check your plan and billing det)"
+  "ai": "non utilisé"
 }
